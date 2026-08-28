@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182392311570",
+    "project_id": "smart-waste-89b92",
+    "storage_bucket": "smart-waste-89b92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182392311570:android:e27aeebf00b1da36c4edcb",
+        "android_client_info": {
+          "package_name": "com.example.masoutenance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIzak64Bqied9dYXWyLVpAS7SWr8mxSYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
